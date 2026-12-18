@@ -1,0 +1,26 @@
+/* Go‘zallik saloni: oynali salon: olxo‘ri va pudra ranglari, Bodoni Moda va Jost shriftlari, arka shaklidagi oyna va narxlar ro‘yxati. */
+:root{--bg:#f8eef0;--surface:#fffafa;--ink:#2b1824;--muted:#6e5563;--line:#e7cfd6;--plum:#3d1230;--radius:2px;--btn-radius:0;--display:"Bodoni Moda",Didot,Georgia,serif;--body:"Jost",system-ui,sans-serif}
+h1,h2{font-weight:500;font-style:italic}h1{font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.02em}
+.brand{font-style:italic;font-weight:500;font-size:1.4rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:clamp(30px,6vw,90px);align-items:end;padding-block:clamp(30px,5vw,70px)}
+.hero-copy{display:grid;gap:24px}
+.quick{display:grid;grid-template-columns:1.4fr 1fr .8fr auto;gap:0;border:1.5px solid var(--ink);background:var(--surface)}
+.quick label{display:grid;padding:8px 14px 6px;border-right:1px solid var(--line)}.quick label span{font-size:.85rem;color:var(--muted)}
+.quick input,.quick select{border:0!important;padding:4px 0!important;min-height:36px!important;background:transparent!important}.quick .btn{min-height:auto;border-radius:0}
+.mirror{--polish:#8e1f5a;background:linear-gradient(160deg,#fff,#f3dde3);border-radius:999px 999px 0 0;aspect-ratio:3/4.4;padding:16% 12% 10%;display:grid;grid-template-rows:1fr auto auto;justify-items:center;gap:14px;box-shadow:inset 0 0 0 10px #fff,inset 0 0 0 11px var(--line),0 30px 60px -30px #3d123066}
+.bottle{width:62%;height:100%;transition:filter .3s}.bottle path{transition:fill .35s}.mirror .cover{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 0 0}
+.shade{font:italic 500 1.5rem var(--display)}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.swatches button{width:34px;height:34px;border-radius:50%;border:0;background:var(--c);box-shadow:0 0 0 2px #fff,0 0 0 3px transparent}.swatches button[aria-pressed=true]{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink)}
+.menu-wrap{background:var(--plum);color:#fbe9ef;margin-top:calc(var(--gap)/2)}.menu-wrap h2{text-align:center;font-size:clamp(2rem,4vw,3.2rem)}
+.menu-wrap .block>h2{margin-bottom:40px}
+.menu-wrap .groups,.menu-wrap .wrap{--muted:#d6b8c6}
+.menu-wrap .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}.menu-wrap .wrap>h2{grid-column:1/-1}
+.group+.group{margin:0}.group-title{font:italic 500 1.8rem var(--display);border-bottom:1px solid #fbe9ef55;padding-bottom:12px}
+.items{gap:0}.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:16px 0;border-bottom:1px dotted #fbe9ef44}
+.item-main{grid-column:1}.item-name{font:500 1.12rem var(--body)}.item-desc{font-size:.95rem}.item-price{grid-column:2;grid-row:1;font-weight:500;font-family:var(--display);font-style:italic;font-size:1.15rem;white-space:nowrap}.item-meta{grid-column:2;grid-row:2;text-align:right}.item-link{grid-column:1;font-size:.95rem;color:#fbe9ef}.item-img{grid-column:1/-1}
+.page-catalog .catalog{max-width:900px}.page-catalog .item{border-color:var(--line)}.page-catalog .item-link{color:var(--accent)}.page-catalog .group-title{border-color:var(--line)}
+.faq h2,.visit h2{font-style:italic}.visit{background:#f0dce2}.foot{background:var(--plum)}
+.form{border:1.5px solid var(--ink);padding:clamp(20px,3vw,34px);background:var(--surface)}
+@media(max-width:960px){.menu-wrap .wrap{grid-template-columns:minmax(0,1fr)}.group+.group{margin-top:24px}.quick{grid-template-columns:1fr 1fr}.quick label{border-bottom:1px solid var(--line)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.mirror{width:min(100%,330px);justify-self:center}}
+@media(max-width:440px){.quick{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,32 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero wrap">
+  <div class="hero-copy">
+    <h1>{{ site.hero }}</h1>
+    <p class="lead">{{ site.description }}</p>
+    <form class="quick" action="{% url 'contact' %}" method="get">
+      <label><span>Xizmat</span><select name="service_type"><option>Soch turmagi</option><option>Soch bo‘yash</option><option selected>Manikyur</option><option>Pedikyur</option><option>Makiyaj</option><option>Qosh va kiprik</option></select></label>
+      <label><span>Kun</span><input type="date" name="appointment_date"></label>
+      <label><span>Vaqt</span><input type="time" name="appointment_time" value="11:00" min="09:00" max="19:00" step="1800"></label>
+      <button class="btn" type="submit">Davom etish</button>
+    </form>
+  </div>
+  <div class="mirror" data-picker="Olcha">
+    {% if site.cover_image_url %}<img class="cover" src="{{ site.cover_image_url }}" alt="">{% else %}<svg class="bottle" viewBox="0 0 200 260" aria-hidden="true"><rect x="78" y="10" width="44" height="80" rx="6" fill="#2b1824"/><rect x="70" y="84" width="60" height="16" rx="4" fill="#4a2a3d"/><path d="M40 112q0-14 14-14h92q14 0 14 14v118q0 22-22 22H62q-22 0-22-22z" fill="var(--polish)"/><path d="M58 120q-4 40 4 110" stroke="#fff" stroke-opacity=".45" stroke-width="8" stroke-linecap="round" fill="none"/></svg>{% endif %}
+    <p class="shade" aria-live="polite"><span data-panel="Olcha">Olcha</span><span data-panel="Pudra" hidden>Pudra</span><span data-panel="Shaftoli" hidden>Shaftoli</span><span data-panel="Lavanda" hidden>Lavanda</span><span data-panel="Qahva" hidden>Qahva</span><span data-panel="Qizil" hidden>Qizil lab</span></p>
+    <div class="swatches" role="group" aria-label="Lak rangini sinab ko‘ring">
+      <button type="button" data-pick="Olcha" style="--c:#8e1f5a" aria-label="Olcha"></button><button type="button" data-pick="Pudra" style="--c:#e8b7c0" aria-label="Pudra"></button><button type="button" data-pick="Shaftoli" style="--c:#f4a582" aria-label="Shaftoli"></button><button type="button" data-pick="Lavanda" style="--c:#b8a1d9" aria-label="Lavanda"></button><button type="button" data-pick="Qahva" style="--c:#6f4434" aria-label="Qahva"></button><button type="button" data-pick="Qizil" style="--c:#c8102e" aria-label="Qizil lab"></button>
+    </div>
+  </div>
+</section>
+<section class="menu-wrap">
+  <div class="wrap block">
+    <h2>Xizmatlar va narxlar</h2>
+    {% include "business_sites/_items.html" %}
+  </div>
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}
