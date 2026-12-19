@@ -1,5 +1,7 @@
 # Go‘zallik saloni
 
+[![Testlar](https://github.com/karimovarslon2009-cyber/django-beauty-salon/actions/workflows/tests.yml/badge.svg)](https://github.com/karimovarslon2009-cyber/django-beauty-salon/actions/workflows/tests.yml)
+
 *Soch, tirnoq va makiyaj*
 
 Tayyor Django sayti: bosh sahifa, katalog, murojaat formasi va to‘liq admin panel. Barcha matn, narx, rasm va savol-javoblarni kod yozmasdan admin paneldan o‘zgartirish mumkin.
